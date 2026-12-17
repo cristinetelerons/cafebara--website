@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>capebara menu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #1c120c;
+            color: #2d231d;
+            margin: 0;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            font-size: 28px;
+            margin-bottom: 5px;
+            color: #fdfbf7;
+            font-style: italic;
+        }
+
+        header p {
+            font-size: 14px;
+            color: #fdfbf7;
+        }
+
+        section {
+            width: 100%;
+            max-width: 100%;
+            margin: 0 auto;
+            padding: 0 20px;
+            box-sizing: border-box;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+
+        td {
+            padding: 15px;
+            width: 25%;
+            vertical-align: top;
+        }
+
+        .category-title {
+            text-align: left;
+            color: #fdfbf7;
+            background-color: #3d261c;
+            padding: 10px 15px;
+            font-size: 20px;
+            letter-spacing: 2px;
+            border-radius: 6px;
+            margin-bottom: 10px;
+        }
+
+        .card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            padding: 12px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            border: 1px solid #e7e2d8;
+        }
+        .card:hover {
+            transform: scale(1.12);
+            box-shadow: 0 12px 24px rgba(0,0,0,0.3);
+            position: relative;
+            z-index: 10;
+}
+        .image-container {
+            overflow: hidden;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            background-color: #f0ebe1;
+        }
+        .image-container: hover {
+            overflow: hidden;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            background-color: #f0ebe1;
+        }
+        img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 8px;
+        }
+
+        .card h3 {
+            font-size: 16px;
+            margin: 0 0 5px 0;
+            text-align: left;
+            background-color: transparent;
+            color: #2d231d;
+        }
+
+        .card p {
+            font-size: 13px;
+            color: #665c54;
+            margin: 0;
+        }
+        .exit-btn {
+            margin-top: 20px;
+            padding: 8px 16px;
+            background: white;
+            border: 1px solid black;
+            border-radius: 4px;
+        }
+
+        .exit-btn a {
+            color: black;
+            text-decoration: none;
+            font-weight: bold;
+            text-align: center;
+        } 
+        .order-btn  {
+            margin-top: 50px;
+            padding: 15px 25px;
+            background: white;
+            border: 1px solid black;
+            border-radius: 4px;
+        }
+
+        .order-btn a {
+            color: black;
+            text-decoration: none;
+            font-weight: bold;
+            text-align: center;
+        } 
+     
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1><marquee behavior="alternate"> CAFÉBARA        CAFÉBARA        CAFÉBARA </marquee></h1>
+        <p>Indulge in handcrafted coffee made with passion and care.</p>
+    </header>
+
+    <section>
+        <div class="category-title">COFFEE</div>
+        <table>
+            <tbody>
+                <tr>
+                    <td>
+                        <div class="card">
+                            <div class="image-container">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8RQ1wvE79U5nYoeltyZkO95Xe4zZOrwbUU2bw5P7yw3k5WFL4-LMZxXG-&s=10" alt="caramel macchiato">
+                            </div>
+                            <h3>CARAMEL MACCHIATO</h3>
+                            <p>High-quality handcrafted beverages, espresso venian bar. <br><center>₱150</center></p>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="card">
+                            <div class="image-container">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSfmptMrdE9PqMjx-S8b2TV50TuaUcwxrKdUfP_K2e7Q&s=10" alt="flat white">
+                            </div>
+                            <h3>Flat White</h3>
+                            <p>High-quality handcrafted breakfast menu and sodat menu.<br><center>₱150</center></p>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="card">
+                            <div class="image-container">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2LbUHnz3NlwlunuVHiLajlR_VDNtC98K0BBwPlomhYw&s=10" alt="Americano">
+                            </div>
+                            <h3>americano</h3>
+                            <p>High-quality photocakes, high-quality fresh pastries.<br><center>₱150</center></p>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="card">
+                            <div class="image-container">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDzc4m4Tt86MoygfMTTFPSdc85eoE6S3wllItLyBk8Ng&s=10" alt="Capuccino">
+                            </div>
+                            <h3>capuccino</h3>
+                            <p>High-quality handcrafted breakfast menu and sodat menu.<br><center>₱150</center></p>
+                        </div>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+        
+        <div class="category-title">NON-COFFEE</div>
+        <table>
+            <tbody>
+                <tr>
+                    <td>
+                        <div class="card">
+                            <div class="image-container">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5SbuG8hU_mCZtUdblvo92EauZ3rddeRxp40Fyry7lwA&s=10" alt="red latte">
+                            </div>
+                            <h3>Red Velvet Latte</h3>
+                            <p>High-quality handcrafted beverages, cold brew selection.<br><center>₱150</center></p>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="card">
+                            <div class="image-container">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV372bdA_RT4chs8kpUuNIANDYoKJOuiDLGUNj4Mm7ww&s=10" alt="MATCHA LATTE">
+                            </div>
+                            <h3>matcha latte</h3>
+                            <p>Somehow handcrafted coves and dessert specials armans.<br><center>₱150</center></p>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="card">
+                            <div class="image-container">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbUAstgx5tc8iyF_sGIiygA0Q-3mHCxMkn4wf2l9rKYw&s=10" alt="lemonade">
+                            </div>
+                            <h3>Lemonade</h3>
+                            <p>High-quality handcrafted beverage, premium beans-arivas.<br><center>₱150</center></p>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="card">
+                            <div class="image-container">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpDYPaay9jUz93eH72zVvbi0gpRmuiCj-ffE4pZKtQVA&s=10" alt="strawberry">
+                            </div>
+                            <h3>Strawberry Milk</h3>
+                            <p>Delicious extra treats freshly prepared every single day.<br><center>₱150</center></p>
+                        </div>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+        
+        <div class="category-title">PASTRY</div>
+        <table>
+            <tbody>
+                <tr>
+                    <td>
+                        <div class="card">
+                            <div class="image-container">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRYuF15i0x6Z7_9rbetLhGFFY02-aNcIIiTiTCHkEBBA&s=10" alt="Butter Crossaint">
+                            </div>
+                            <h3>Butter Croissant</h3>
+                            <p>High-quality handcrafted beverages, cold brew selection.<br><center>₱150</center></p>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="card">
+                            <div class="image-container">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYug24IkI2lyBWN_f3vOu5mX4Lgcx9k0OlP07rBmJKtw&s=10" alt="Chocolate Crossaint">
+                            </div>
+                            <h3>Chocolate Croissant</h3>
+                            <p>Somehow handcrafted coves and dessert specials armans.<br><center>₱150</center></p>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="card">
+                            <div class="image-container">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFkEXAP7phxc6PxfdHedBgfk7aAlem13c6DqTwjUTZOA&s=10" alt="Cinnamon Role">
+                            </div>
+                            <h3>Cinnamon Roll</h3>
+                            <p>High-quality handcrafted beverage, premium beans-arivas.<br> <center>₱150</center></p>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="card">
+                            <div class="image-container">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTk0JjZLalb_674SZvcr3q-enQ4RhWjB_RbR-DX0IM4xQ&s=10" alt="Cheesecake">
+                            </div>
+                            <h3>Cheesecake</h3>
+                            <p>Delicious extra treats freshly prepared every single day.<br> <center>₱150</center></p>
+                        </div>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+ <div class="category-title">FLOWERS</div>
+        <table>
+            <tbody>
+                <tr>
+                    <td>
+                        <div class="card">
+                            <div class="image-container">
+                                <img src="https://i.pinimg.com/736x/d5/2b/89/d52b89bbf16ed1e1cae68154ac887de3.jpg" alt="red latte">
+                            </div>
+                            <h3>White Roses w/ Soft Blue Baby's Breath</h3>
+                            <p><br><center>₱200</center></p>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="card">
+                            <div class="image-container">
+                                <img src="https://i.pinimg.com/736x/77/58/41/775841a1bd5eba7783479e75a0a61d37.jpg" alt="MATCHA LATTE">
+                            </div>
+                            <h3>Soft Pink Lily</h3>
+                            <p><br><center>₱200</center></p>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="card">
+                            <div class="image-container">
+                                <img src="https://i.pinimg.com/736x/7e/2e/e1/7e2ee107b9e64ea0b587fbe8b554bfa6.jpg" alt="lemonade">
+                            </div>
+                            <h3>Orange Tulips </h3>
+                            <p><br><center>₱200</center></p>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="card">
+                            <div class="image-container">
+                                <img src="https://i.pinimg.com/736x/84/8d/00/848d000a3684370676e42e750c62acd5.jpg" alt="strawberry">
+                            </div>
+                            <h3>Sunflower</h3>
+                            <p><br><center>₱200</center></p>
+                        </div>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+    <button class="order-btn"><a href="orderhere.html">ORDER HERE</a></button>
+
+    <button class="exit-btn"><a href="coffee.html">EXIT</a></button>
+
+</body>
+</html>

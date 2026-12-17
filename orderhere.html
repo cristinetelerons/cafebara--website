@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Capebara</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #1c120c;
+            color: #ffffff;
+            margin: 0;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 26px;
+            color: #fdfbf7;
+            margin-bottom: 5px;
+            font-style: italic;
+        }
+
+        p {
+            font-size: 14px;
+            color: #d1c7bd;
+        }
+
+        section {
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto 20px auto;
+        }
+
+        h2 {
+            background-color: #3d261c;
+            color: #ffffff;
+            text-align: center;
+            padding: 8px;
+            border-radius: 5px;
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        td {
+            padding: 8px;
+            vertical-align: top;
+            width: 25%;
+        }
+
+        .card {
+            background-color: #ffffff;
+            color: #2d231d;
+            padding: 10px;
+            border-radius: 8px;
+        }
+
+        img {
+            width: 100%;
+            height: 110px;
+            object-fit: cover;
+            display: block;
+            border-radius: 5px;
+            margin-bottom: 8px;
+        }
+
+        .item-title {
+            font-size: 14px;
+            font-weight: bold;
+            margin: 0 0 3px 0;
+        }
+
+        .item-price {
+            font-size: 13px;
+            color: #665c54;
+            font-weight: bold;
+            margin: 0 0 5px 0;
+        }
+
+        label {
+            font-size: 12px;
+            font-weight: bold;
+            display: block;
+            margin-top: 5px;
+        }
+
+        input {
+            width: 100%;
+            padding: 6px;
+            margin-top: 3px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+
+        .checkout-box {
+            background-color: #ffffff;
+            color: #2d231d;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        button {
+            background-color: #3d261c;
+            color: #ffffff;
+            border: none;
+            padding: 10px;
+            font-size: 14px;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            background-color: #59392b;
+        }
+
+        .receipt-box {
+            background-color: #fdfbf7;
+            color: #2d231d;
+            padding: 15px;
+            border-radius: 6px;
+            border: 2px dashed #3d261c;
+            margin-top: 10px;
+            font-size: 13px;
+        }
+        .exit-btn {
+            margin-top: 20px;
+            padding: 8px 16px;
+            background: white;
+            border: 1px solid black;
+            border-radius: 4px;
+        }
+
+        .exit-btn a {
+            color: black;
+            text-decoration: none;
+            font-weight: bold;
+        } 
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>CAFÉBARA  ORDERING</h1>
+        <p>Choose your items, enter your details, and print your receipt!</p>
+    </header>
+
+   
+    <section>
+        <h2>COFFEE MENU</h2>
+        <table>
+            <tr>
+                <td>
+                    <div class="card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8RQ1wvE79U5nYoeltyZkO95Xe4zZOrwbUU2bw5P7yw3k5WFL4-LMZxXG-&s=10" alt="Caramel Macchiato">
+                        <p class="item-title">Caramel Macchiato</p>
+                        <p class="item-price">₱150</p>
+                        <label>Qty:</label>
+                        <input type="number" id="c1" value="0" min="0">
+                    </div>
+                </td>
+                <td>
+                    <div class="card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSfmptMrdE9PqMjx-S8b2TV50TuaUcwxrKdUfP_K2e7Q&s=10" alt="Flat White">
+                        <p class="item-title">Flat White</p>
+                        <p class="item-price">₱140</p>
+                        <label>Qty:</label>
+                        <input type="number" id="c2" value="0" min="0">
+                    </div>
+                </td>
+                <td>
+                    <div class="card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2LbUHnz3NlwlunuVHiLajlR_VDNtC98K0BBwPlomhYw&s=10" alt="Americano">
+                        <p class="item-title">Americano</p>
+                        <p class="item-price">₱130</p>
+                        <label>Qty:</label>
+                        <input type="number" id="c3" value="0" min="0">
+                    </div>
+                </td>
+                <td>
+                    <div class="card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDzc4m4Tt86MoygfMTTFPSdc85eoE6S3wllItLyBk8Ng&s=10" alt="Cappuccino">
+                        <p class="item-title">Cappuccino</p>
+                        <p class="item-price">₱145</p>
+                        <label>Qty:</label>
+                        <input type="number" id="c4" value="0" min="0">
+                    </div>
+                </td>
+            </tr>
+        </table>
+    </section>
+
+    
+    <section>
+        <h2>NON-COFFEE MENU</h2>
+        <table>
+            <tr>
+                <td>
+                    <div class="card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5SbuG8hU_mCZtUdblvo92EauZ3rddeRxp40Fyry7lwA&s=10" alt="Red Velvet Latte">
+                        <p class="item-title">Red Velvet Latte</p>
+                        <p class="item-price">₱140</p>
+                        <label>Qty:</label>
+                        <input type="number" id="nc1" value="0" min="0">
+                    </div>
+                </td>
+                <td>
+                    <div class="card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV372bdA_RT4chs8kpUuNIANDYoKJOuiDLGUNj4Mm7ww&s=10" alt="Matcha Latte">
+                        <p class="item-title">Matcha Latte</p>
+                        <p class="item-price">₱150</p>
+                        <label>Qty:</label>
+                        <input type="number" id="nc2" value="0" min="0">
+                    </div>
+                </td>
+                <td>
+                    <div class="card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbUAstgx5tc8iyF_sGIiygA0Q-3mHCxMkn4wf2l9rKYw&s=10" alt="Lemonade">
+                        <p class="item-title">Lemonade</p>
+                        <p class="item-price">₱110</p>
+                        <label>Qty:</label>
+                        <input type="number" id="nc3" value="0" min="0">
+                    </div>
+                </td>
+                <td>
+                    <div class="card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpDYPaay9jUz93eH72zVvbi0gpRmuiCj-ffE4pZKtQVA&s=10" alt="Strawberry Milk">
+                        <p class="item-title">Strawberry Milk</p>
+                        <p class="item-price">₱130</p>
+                        <label>Qty:</label>
+                        <input type="number" id="nc4" value="0" min="0">
+                    </div>
+                </td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>PASTRY MENU</h2>
+        <table>
+            <tr>
+                <td>
+                    <div class="card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRYuF15i0x6Z7_9rbetLhGFFY02-aNcIIiTiTCHkEBBA&s=10" alt="Butter Croissant">
+                        <p class="item-title">Butter Croissant</p>
+                        <p class="item-price">₱100</p>
+                        <label>Qty:</label>
+                        <input type="number" id="p1" value="0" min="0">
+                    </div>
+                </td>
+                <td>
+                    <div class="card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYug24IkI2lyBWN_f3vOu5mX4Lgcx9k0OlP07rBmJKtw&s=10" alt="Chocolate Croissant">
+                        <p class="item-title">Choco Croissant</p>
+                        <p class="item-price">₱120</p>
+                        <label>Qty:</label>
+                        <input type="number" id="p2" value="0" min="0">
+                    </div>
+                </td>
+                <td>
+                    <div class="card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFkEXAP7phxc6PxfdHedBgfk7aAlem13c6DqTwjUTZOA&s=10" alt="Cinnamon Roll">
+                        <p class="item-title">Cinnamon Roll</p>
+                        <p class="item-price">₱110</p>
+                        <label>Qty:</label>
+                        <input type="number" id="p3" value="0" min="0">
+                    </div>
+                </td>
+                <td>
+                    <div class="card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTk0JjZLalb_674SZvcr3q-enQ4RhWjB_RbR-DX0IM4xQ&s=10" alt="Cheesecake">
+                        <p class="item-title">Cheesecake</p>
+                        <p class="item-price">₱160</p>
+                        <label>Qty:</label>
+                        <input type="number" id="p4" value="0" min="0">
+                    </div>
+                </td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- CUSTOMER DETAILS & RECEIPT -->
+    <section>
+        <h2>CUSTOMER INFO & RECEIPT</h2>
+        <table>
+            <tr>
+                <td style="width: 50%;">
+                    <div class="checkout-box">
+                        <label>Customer Name:</label>
+                        <input type="text" id="name" placeholder="Enter name">
+
+                        <label>Delivery Address:</label>
+                        <input type="text" id="address" placeholder="Enter address">
+
+                        <label>Contact Number:</label>
+                        <input type="text" id="contact" placeholder="Enter phone number">
+
+                        <button onclick="myOrder()">Get Receipt</button>
+                    </div>
+                </td>
+                <td style="width: 50%;">
+                    <div class="checkout-box" style="height: 100%;">
+                        <strong>Official Receipt</strong>
+                        <div class="receipt-box" id="receipt">
+                            <i>Fill out your details and quantities, then click 'Get Receipt'.</i>
+                        </div>
+                    </div>
+                </td>
+            </tr>
+        </table>
+    </section>
+
+    <script>
+        function myOrder() {
+            var n = document.getElementById("name").value;
+            var a = document.getElementById("address").value;
+            var c = document.getElementById("contact").value;
+
+            if (n === "" || a === "" || c === "") {
+                alert("Please enter Name, Address, and Contact Number.");
+                return;
+            }
+
+            var q1 = parseInt(document.getElementById("c1").value) || 0;
+            var q2 = parseInt(document.getElementById("c2").value) || 0;
+            var q3 = parseInt(document.getElementById("c3").value) || 0;
+            var q4 = parseInt(document.getElementById("c4").value) || 0;
+            var q5 = parseInt(document.getElementById("nc1").value) || 0;
+            var q6 = parseInt(document.getElementById("nc2").value) || 0;
+            var q7 = parseInt(document.getElementById("nc3").value) || 0;
+            var q8 = parseInt(document.getElementById("nc4").value) || 0;
+            var q9 = parseInt(document.getElementById("p1").value) || 0;
+            var q10 = parseInt(document.getElementById("p2").value) || 0;
+            var q11 = parseInt(document.getElementById("p3").value) || 0;
+            var q12 = parseInt(document.getElementById("p4").value) || 0;
+
+            var sum = (q1*150) + (q2*140) + (q3*130) + (q4*145) +
+                      (q5*140) + (q6*150) + (q7*110) + (q8*130) +
+                      (q9*100) + (q10*120) + (q11*110) + (q12*160);
+
+            if (sum === 0) {
+                document.getElementById("receipt").innerHTML = "<span style='color:red;'>Please order at least one item!</span>";
+                return;
+            }
+
+            var text = "<strong>Name:</strong> " + n + "<br>" +
+                       "<strong>Address:</strong> " + a + "<br>" +
+                       "<strong>Contact:</strong> " + c + "<br><hr>";
+
+            if (q1 > 0) text += "Caramel Macchiato (" + q1 + ") - ₱" + (q1*150) + "<br>";
+            if (q2 > 0) text += "Flat White (" + q2 + ") - ₱" + (q2*140) + "<br>";
+            if (q3 > 0) text += "Americano (" + q3 + ") - ₱" + (q3*130) + "<br>";
+            if (q4 > 0) text += "Cappuccino (" + q4 + ") - ₱" + (q4*145) + "<br>";
+            if (q5 > 0) text += "Red Velvet Latte (" + q5 + ") - ₱" + (q5*140) + "<br>";
+            if (q6 > 0) text += "Matcha Latte (" + q6 + ") - ₱" + (q6*150) + "<br>";
+            if (q7 > 0) text += "Lemonade (" + q7 + ") - ₱" + (q7*110) + "<br>";
+            if (q8 > 0) text += "Strawberry Milk (" + q8 + ") - ₱" + (q8*130) + "<br>";
+            if (q9 > 0) text += "Butter Croissant (" + q9 + ") - ₱" + (q9*100) + "<br>";
+            if (q10 > 0) text += "Choco Croissant (" + q10 + ") - ₱" + (q10*120) + "<br>";
+            if (q11 > 0) text += "Cinnamon Roll (" + q11 + ") - ₱" + (q11*110) + "<br>";
+            if (q12 > 0) text += "Cheesecake (" + q12 + ") - ₱" + (q12*160) + "<br>";
+
+            text += "<hr><strong>Total: ₱" + sum + ".00</strong>";
+
+            document.getElementById("receipt").innerHTML = text;
+        }
+    </script>
+<button class="exit-btn"><a href="coffee.html">EXIT</a></button>
+</body>
+</html>

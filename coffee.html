@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CAPEBARA</title>
+    <style>
+        body {
+            background-color: #1c120c;
+            color: #f5ebe6;
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+        header {
+            text-align: center;
+            padding: 15px;
+            background-color: #2b1c13;
+        }
+        nav {
+            margin-top: 5px;
+        }
+        nav a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+        main {
+            display: flex;
+        }
+        .left-content {
+            width: 70%;
+            padding: 20px;
+        }
+        .right-map {
+            width: 30%;
+            padding: 20px;
+        }
+        h1 {
+            font-size: 40px;
+            color: #f5ebe6;
+            font-style: italic;
+        }
+        section {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid white;
+            border-radius: 5px;
+            padding: 3px;
+            margin-bottom: 10px;
+        }
+        div {
+            margin: 10px 0;
+            text-align: center;
+        }
+        .card-grid {
+            display: flex;
+            justify-content: space-between;
+        }
+        .card {
+            width: 30%;
+            background-color: #3d281c;
+            text-align: center;
+            padding: 7px;
+        }
+        iframe {
+            width: 100%;
+            height: 350px;
+            border: none;
+        }
+        table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 15px 0;
+        }
+        td {
+            background-color: #3d281c;
+            text-align: center;
+            padding: 30px;
+            width: 33%;
+        }
+        img {
+            width: 90%;
+            height: 70px;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-bottom: 15px;
+        }
+        input[type="text"] {
+            padding: 8px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+        button[type="submit"] {
+            padding: 8px;
+            background-color: #f5ebe6;
+            color: #1c120c;
+            font-weight: bold;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        @keyframes fallOnce {
+            0% {
+                transform: translateY(-50px) rotate(0deg);
+                opacity: 0.9;
+            }
+            100% {
+                transform: translateY(105vh) rotate(360deg);
+                opacity: 0.9;
+            }
+        }
+        .falling-bean {
+            position: fixed;
+            top: -50px;
+            width: 22px;
+            height: 16px;
+            background-color: #6f4e37;
+            border-radius: 50% / 40%;
+            box-shadow: inset -2px -2px 0px #3d261c;
+            animation: fallOnce 2.5s ease-in forwards;
+            z-index: 9999;
+            pointer-events: none;
+        }
+        .falling-bean::after {
+            content: '';
+            position: absolute;
+            top: 7px;
+            left: 2px;
+            width: 18px;
+            height: 10px;
+            background-color: #3d261c;
+            transform: rotate(15deg);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="">HOME |</a>
+            <a href="exploremenu.html">MENU |</a>
+            <a href="about.html">ABOUT US / CONTACT INFO </a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="left-content">
+           <h1><marquee behavior="alternate"> CAFÉBARA    CAFÉBARA   CAFÉBARA </marquee></h1>
+            <div>Indulge in handcrafted coffee made with passion and care.</div>
+            
+            <section>
+                <div class="card-grid">
+                    <div class="card">
+                        <h4>Specialty Brews</h4>
+                        <p>Expertly crafted for coffee connoisseurs.</p>
+                    </div>
+                    <div class="card">
+                        <h4>Cozy Ambience</h4>
+                        <p>A warm and inviting place to relax.</p>
+                    </div>
+                    <div class="card">
+                        <h4>Fresh Beans</h4>
+                        <p>Premium beans, roasted to perfection.</p>
+                    </div>
+                </div>
+            </section>
+
+          <section>
+            <h3>Our Specialty Coffees</h3>
+                <table>
+                <tr>
+                    <td>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8RQ1wvE79U5nYoeltyZkO95Xe4zZOrwbUU2bw5P7yw3k5WFL4-LMZxXG-&s=10" alt="Caramel Macchiato">
+                        <h3>Caramel Macchiato</h3>
+                    </td>
+                    <td>
+                       <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSfmptMrdE9PqMjx-S8b2TV50TuaUcwxrKdUfP_K2e7Q&s=10" alt="Flat White">
+                        <h3>Flat White</h3>
+                    </td>
+                    <td>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2LbUHnz3NlwlunuVHiLajlR_VDNtC98K0BBwPlomhYw&s=10" alt="Americano">
+                        <h3>Americano</h3>
+                    </td>
+                </tr>
+            </table></section>
+        </div>
+
+        <div class="right-map">
+            <h2> FIND US </h2>
+            <form>
+                 <label> EMAIL: </label>
+                <input type="text" placeholder="Type your email here...">
+               <button type="submit">SUBMIT</button>
+            </form>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3925.353347502476!2d123.8441!3d10.2452!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTDCsDE0JzQzLjIiTiAxMjPCsDUwJzM4LjgiRQ!5e0!3m2!1sen!2sph!4v1610000000000!5m2!1sen!2sph" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </main>
+    <section>
+         <center><p> Discovering exceptional coffee in a cozy setting. Highly recommended </p> </center>
+    </section>
+
+    <script>
+        window.onload = function() {
+            const numberOfBeans = 80;
+            for (let i = 0; i < numberOfBeans; i++) {
+                const bean = document.createElement('div');
+                bean.className = 'falling-bean';
+                bean.style.left = Math.random() * window.innerWidth + 'px';
+                bean.style.animationDuration = (Math.random() * 1.5 + 1.5) + 's';
+                bean.style.animationDelay = (Math.random() * 0.8) + 's';
+                document.body.appendChild(bean);
+
+                bean.addEventListener('animationend', function() {
+                    bean.remove();
+                });
+            }
+        };
+    </script>
+</body>
+</html>
